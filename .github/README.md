@@ -482,6 +482,13 @@ https://codeberg.org/alicia/portainer-templates/raw/branch/main/templates.json
 	<tbody>
 		<tr>
             <td align="center">
+                <a href="https://github.com/khulnasoft-org">
+                    <img src="https://avatars.githubusercontent.com/u/373566843?v=4" width="80;" alt="khulnasoft-org"/>
+                    <br />
+                    <sub><b>KhulnaSoft, Ltd</b></sub>
+                </a>
+            </td>
+            <td align="center">
                 <a href="https://github.com/renovate-bot">
                     <img src="https://avatars.githubusercontent.com/u/25180681?v=4" width="80;" alt="renovate-bot"/>
                     <br />
